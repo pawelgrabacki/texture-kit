@@ -1,0 +1,14 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "texture-kit-pawel-test"
+version = "0.0.1"
+description = "CLI toolkit for working with textures"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+
+[project.scripts]
+texture-kit = "texture_kit:main"
