@@ -1,2 +1,2 @@
 # tex-kit
-texture-processing pipeline in Go
+texture-processing pipeline in python
