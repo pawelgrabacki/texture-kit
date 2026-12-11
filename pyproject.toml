@@ -12,3 +12,6 @@ requires-python = ">=3.9"
 
 [project.scripts]
 texture-kit = "texture_kit:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/texture_kit"]
