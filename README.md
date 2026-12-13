@@ -1,7 +1,7 @@
-# tex-kit
+# texture-kit
 texture-processing pipeline in python
 
-[testpypi](https://test.pypi.org/project/texture-kit/)
+[![TestPyPI version](https://img.shields.io/pypi/v/texture-kit?pypiBaseUrl=https://test.pypi.org&label=testpypi)](https://test.pypi.org/project/texture-kit/)
 
 ## Install
 
@@ -13,12 +13,13 @@ pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/
 
 ```
 texture-kit -h                       # help
-texture-kit -i                       # tool info
+texture-kit -v                       # version (also --version)
+texture-kit -i                       # tool info (version, author, homepage)
 texture-kit -a                       # alpha masks for every PNG in the current folder -> masks/
 texture-kit -a -o out a.png b.png    # alpha masks for chosen files -> out/
 ```
 
-`-a` and `-i` are shortcuts for the `alpha_to_bitmap` and `info` commands.
+`-a`, `-i` and `-v` are shortcuts for the `alpha_to_bitmap`, `info` and `version` commands.
 
 ## References
 
