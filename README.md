@@ -1,12 +1,12 @@
 # texture-kit
 texture-processing pipeline in python
 
-[![TestPyPI version](https://img.shields.io/pypi/v/texture-kit?pypiBaseUrl=https://test.pypi.org&label=testpypi)](https://test.pypi.org/project/texture-kit/)
+[![PyPI version](https://img.shields.io/pypi/v/texture-kit)](https://pypi.org/project/texture-kit/)
 
 ## Install
 
 ```
-pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ texture-kit
+pip install texture-kit
 ```
 
 ## Usage

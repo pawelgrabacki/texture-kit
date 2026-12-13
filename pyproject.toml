@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "texture-kit"
-version = "0.0.4"
+version = "0.0.1"
 description = "CLI toolkit for working with textures"
 readme = "README.md"
 license = "MIT"
