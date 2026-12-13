@@ -2,6 +2,7 @@
 
 Usage: texture-kit [-h] command [argument...]
        texture-kit -a|-i [argument...]
+       texture-kit -v|--version
 
 The dispatcher only finds the command; each command parses its own options.
 """
@@ -12,12 +13,18 @@ import sys
 from texture_kit.commands import COMMANDS
 from texture_kit.common import EXIT_OK, PROG, usage_error
 
-USAGE = f"usage: {PROG} [-h] command [argument...]\n       {PROG} -a|-i [argument...]"
+USAGE = (
+    f"usage: {PROG} [-h] command [argument...]\n"
+    f"       {PROG} -a|-i [argument...]\n"
+    f"       {PROG} -v|--version"
+)
 
 # Shortcut switches: `texture-kit -X args...` is the same as `texture-kit command args...`.
 SHORTCUTS = {
     "-a": "alpha_to_bitmap",
     "-i": "info",
+    "-v": "version",
+    "--version": "version",
 }
 
 
@@ -25,9 +32,10 @@ def print_help() -> None:
     print(USAGE)
     print()
     print("options:")
-    print("  -h  show this help")
+    width = max(len(switch) for switch in SHORTCUTS)
+    print(f"  {'-h':<{width}}  show this help")
     for switch, name in SHORTCUTS.items():
-        print(f"  {switch}  same as '{name}'")
+        print(f"  {switch:<{width}}  same as '{name}'")
     print()
     print("commands:")
     width = max(len(name) for name in COMMANDS)
